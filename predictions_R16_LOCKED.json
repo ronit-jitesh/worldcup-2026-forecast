@@ -1,0 +1,103 @@
+{
+  "model": "Dixon-Coles + 7-feature scorecard + Monte Carlo",
+  "locked_at_utc": "2026-07-05T04:46:18.873383+00:00",
+  "note": "Pre-kickoff Round of 16 forecast. Not revised after this timestamp. Scorelines are modal (most-likely), reported with their probability mass, not as point facts.",
+  "round_of_16": [
+    {
+      "home": "Canada",
+      "away": "Morocco",
+      "p_home_win_90": 0.338,
+      "p_draw_90": 0.265,
+      "p_away_win_90": 0.398,
+      "advance_home": 0.434,
+      "advance_away": 0.566,
+      "modal_scoreline": "Canada 1-1 Morocco",
+      "modal_scoreline_prob": 0.126,
+      "goes_to_shootout_risk": 0.265
+    },
+    {
+      "home": "Paraguay",
+      "away": "France",
+      "p_home_win_90": 0.104,
+      "p_draw_90": 0.174,
+      "p_away_win_90": 0.721,
+      "advance_home": 0.207,
+      "advance_away": 0.793,
+      "modal_scoreline": "Paraguay 0-2 France",
+      "modal_scoreline_prob": 0.121,
+      "goes_to_shootout_risk": 0.174
+    },
+    {
+      "home": "Brazil",
+      "away": "Norway",
+      "p_home_win_90": 0.612,
+      "p_draw_90": 0.219,
+      "p_away_win_90": 0.169,
+      "advance_home": 0.741,
+      "advance_away": 0.259,
+      "modal_scoreline": "Brazil 2-0 Norway",
+      "modal_scoreline_prob": 0.107,
+      "goes_to_shootout_risk": 0.219
+    },
+    {
+      "home": "Mexico",
+      "away": "England",
+      "p_home_win_90": 0.478,
+      "p_draw_90": 0.255,
+      "p_away_win_90": 0.267,
+      "advance_home": 0.617,
+      "advance_away": 0.383,
+      "modal_scoreline": "Mexico 1-1 England",
+      "modal_scoreline_prob": 0.121,
+      "goes_to_shootout_risk": 0.255
+    },
+    {
+      "home": "Portugal",
+      "away": "Spain",
+      "p_home_win_90": 0.269,
+      "p_draw_90": 0.256,
+      "p_away_win_90": 0.475,
+      "advance_home": 0.409,
+      "advance_away": 0.591,
+      "modal_scoreline": "Portugal 1-1 Spain",
+      "modal_scoreline_prob": 0.122,
+      "goes_to_shootout_risk": 0.256
+    },
+    {
+      "home": "USA",
+      "away": "Belgium",
+      "p_home_win_90": 0.462,
+      "p_draw_90": 0.258,
+      "p_away_win_90": 0.28,
+      "advance_home": 0.58,
+      "advance_away": 0.42,
+      "modal_scoreline": "USA 1-1 Belgium",
+      "modal_scoreline_prob": 0.122,
+      "goes_to_shootout_risk": 0.258
+    },
+    {
+      "home": "Argentina",
+      "away": "Egypt",
+      "p_home_win_90": 0.694,
+      "p_draw_90": 0.187,
+      "p_away_win_90": 0.119,
+      "advance_home": 0.804,
+      "advance_away": 0.196,
+      "modal_scoreline": "Argentina 2-0 Egypt",
+      "modal_scoreline_prob": 0.118,
+      "goes_to_shootout_risk": 0.187
+    },
+    {
+      "home": "Switzerland",
+      "away": "Colombia",
+      "p_home_win_90": 0.311,
+      "p_draw_90": 0.262,
+      "p_away_win_90": 0.427,
+      "advance_home": 0.442,
+      "advance_away": 0.558,
+      "modal_scoreline": "Switzerland 1-1 Colombia",
+      "modal_scoreline_prob": 0.125,
+      "goes_to_shootout_risk": 0.262
+    }
+  ]
+}

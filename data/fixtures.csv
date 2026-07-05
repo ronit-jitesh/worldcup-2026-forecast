@@ -1,0 +1,9 @@
+match_id,qf_group,home_team,away_team,venue,venue_country,home_nation,altitude,hot,fatigued_team
+89,QF1,Canada,Morocco,Houston,USA,Canada,0,1,Morocco
+90,QF1,Paraguay,France,Philadelphia,USA,none,0,0,Paraguay
+91,QF3,Brazil,Norway,New York/New Jersey,USA,none,0,0,none
+92,QF3,Mexico,England,Mexico City,Mexico,Mexico,1,0,none
+93,QF2,Portugal,Spain,Dallas,USA,none,0,1,none
+94,QF2,USA,Belgium,Seattle,USA,USA,0,0,Belgium
+95,QF4,Argentina,Egypt,Atlanta,USA,none,0,0,Egypt
+96,QF4,Switzerland,Colombia,Vancouver,Canada,none,0,0,none
